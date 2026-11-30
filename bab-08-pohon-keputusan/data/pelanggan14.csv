@@ -1,0 +1,15 @@
+id,kanal,harga,kirim,member,beli_lagi
+C01,web,mahal,lambat,ya,tidak
+C02,web,mahal,lambat,tidak,tidak
+C03,aplikasi,mahal,lambat,ya,ya
+C04,medsos,sedang,lambat,ya,ya
+C05,medsos,murah,cepat,ya,ya
+C06,medsos,murah,cepat,tidak,tidak
+C07,aplikasi,murah,cepat,tidak,ya
+C08,web,sedang,lambat,ya,tidak
+C09,web,murah,cepat,ya,ya
+C10,medsos,sedang,cepat,ya,ya
+C11,web,sedang,cepat,tidak,ya
+C12,aplikasi,sedang,lambat,tidak,ya
+C13,aplikasi,mahal,cepat,ya,ya
+C14,medsos,sedang,lambat,tidak,tidak
