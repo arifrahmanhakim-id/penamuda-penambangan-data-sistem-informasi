@@ -10,6 +10,11 @@ from mlxtend.frequent_patterns import (
     apriori, association_rules)
 from mlxtend.preprocessing import TransactionEncoder
 
+plt.rcParams.update({"font.size": 7.5,
+                     "xtick.labelsize": 7,
+                     "ytick.labelsize": 7,
+                     "legend.fontsize": 7})
+
 MARUN, ABU = "#7B1E2B", "#9A9AA0"
 GESER = {"susu→roti": (-.01, -.07),
          "gula→susu": (-.02, -.07),
@@ -24,12 +29,12 @@ for k in (1, 2):
         if s > 0:
             data.append((", ".join(c), s))
 data.sort(key=lambda x: x[1])
-fig, ax = plt.subplots(figsize=(3.85, 3.37), dpi=200)
+fig, ax = plt.subplots(figsize=(3.27, 2.86), dpi=200)
 warna = [MARUN if s >= 0.5 else ABU for _, s in data]
 ax.barh([d[0] for d in data], [d[1] for d in data],
         color=warna)
 ax.axvline(0.5, color="black", ls="--", lw=.8)
-ax.text(0.51, 0.3, "min support 0,5", fontsize=8)
+ax.text(0.51, 0.3, "min support 0,5", fontsize=7)
 ax.set_xlabel("Support")
 ax.tick_params(labelsize=8)
 ax.spines[["top", "right"]].set_visible(False)
@@ -43,7 +48,7 @@ sering = apriori(X, min_support=0.5,
                  use_colnames=True)
 r = association_rules(sering, metric="confidence",
                       min_threshold=0.7)
-fig, ax = plt.subplots(figsize=(3.85, 2.62), dpi=200)
+fig, ax = plt.subplots(figsize=(3.27, 2.23), dpi=200)
 for _, b in r.iterrows():
     nama = (",".join(b["antecedents"]) + "→"
             + ",".join(b["consequents"]))
@@ -51,10 +56,10 @@ for _, b in r.iterrows():
     w = MARUN if lift > 1 else ABU
     ax.scatter(conf, lift, color=w, s=30)
     dx, dy = GESER.get(nama, (.008, .02))
-    ax.text(conf + dx, lift + dy, nama, fontsize=8)
+    ax.text(conf + dx, lift + dy, nama, fontsize=7)
 ax.axhline(1, color="black", ls="--", lw=.8)
 ax.text(0.9, 1.02, "lift = 1 (saling bebas)",
-        fontsize=8)
+        fontsize=7)
 ax.set_ylim(0.8, 1.72)
 ax.set_xlim(0.69, 1.08)
 ax.set_xlabel("Confidence")
