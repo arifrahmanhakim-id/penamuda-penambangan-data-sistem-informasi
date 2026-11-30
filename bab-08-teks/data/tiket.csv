@@ -1,0 +1,5 @@
+id,teks,kategori
+T1,paket belum sampai,pengiriman
+T2,paket rusak saat sampai,pengiriman
+T3,pembayaran gagal,pembayaran
+T4,saldo terpotong pembayaran gagal,pembayaran

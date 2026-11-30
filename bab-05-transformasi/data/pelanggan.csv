@@ -1,9 +1,0 @@
-id,kota,member,kepuasan,tahun,transaksi,belanja,churn
-P01,Bandung,ya,tinggi,2021,12,1450,tidak
-P02,Jakarta,tidak,rendah,2023,3,320,ya
-P03,Surabaya,ya,sedang,2022,8,960,tidak
-P04,Bandung,tidak,sedang,2024,2,180,ya
-P05,Medan,ya,tinggi,2020,15,1880,tidak
-P06,Jakarta,tidak,rendah,2023,4,410,ya
-P07,Surabaya,ya,tinggi,2021,10,1230,tidak
-P08,Medan,tidak,sedang,2022,6,640,tidak

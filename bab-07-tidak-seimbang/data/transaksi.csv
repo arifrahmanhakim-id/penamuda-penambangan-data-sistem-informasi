@@ -1,0 +1,15 @@
+id,nominal,frekuensi,kelas
+N1,2,1,normal
+N2,3,2,normal
+N3,1,1,normal
+N4,4,2,normal
+N5,2,3,normal
+N6,5,1,normal
+N7,3,3,normal
+N8,4,4,normal
+N9,1,2,normal
+N10,5,3,normal
+F1,6,4,curang
+F2,8,6,curang
+F3,5,5,curang
+F4,9,7,curang

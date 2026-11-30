@@ -1,0 +1,21 @@
+id,teks,kategori,peran
+K1,paket saya belum sampai,pengiriman,latih
+K2,kurir tidak datang mengantar paket,pengiriman,latih
+K3,paket rusak saat diterima,pengiriman,latih
+K4,resi pengiriman tidak bisa dilacak,pengiriman,latih
+K5,pembayaran gagal tetapi saldo terpotong,pembayaran,latih
+K6,transfer sudah dilakukan tetapi belum terverifikasi,pembayaran,latih
+K7,refund dana belum masuk,pembayaran,latih
+K8,tagihan muncul dua kali,pembayaran,latih
+K9,tidak bisa masuk ke akun,akun,latih
+K10,lupa kata sandi akun saya,akun,latih
+K11,kode otp tidak terkirim,akun,latih
+K12,akun saya terblokir,akun,latih
+U1,dana pembayaran belum masuk,pembayaran,uji
+U2,saya tidak bisa melacak paket,pengiriman,uji
+U3,kata sandi saya tidak bisa dipakai,akun,uji
+U4,saldo saya terpotong tetapi pesanan gagal,pembayaran,uji
+U5,paket belum diterima sampai sekarang,pengiriman,uji
+U6,otp untuk masuk akun tidak muncul,akun,uji
+U7,saya tidak bisa membayar tagihan,pembayaran,uji
+U8,akun saya belum bisa dipakai,akun,uji
